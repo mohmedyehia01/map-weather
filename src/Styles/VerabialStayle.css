@@ -1,0 +1,88 @@
+/* =============================================
+   CSS Variables - Weather App Design System
+   ============================================= */
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@300;400;500;600;700&display=swap');
+
+:root {
+  /* UV Gradients */
+  --uv-low: linear-gradient(135deg, #a8e6cf, #56c596);
+  --uv-moderate: linear-gradient(135deg, #ffe066, #fabf39);
+  --uv-high: linear-gradient(135deg, #FF9F1C, #FF7F11);
+  --uv-very-high: linear-gradient(135deg, #FF6F59, #E63946);
+  --uv-extreme: linear-gradient(135deg, #6A00F4, #BC4BFF);
+
+  /* Card Styling */
+  --card-bg: rgba(255, 255, 255, 0.08);
+  --card-bg-dark: rgba(0, 0, 0, 0.15);
+  --card-bg-border: rgba(255, 255, 255, 0.18);
+  --card-hover-bg: rgba(255, 255, 255, 0.15);
+  --card-radius: 20px;
+  --card-shadow: 0 8px 32px rgba(0, 0, 0, 0.25);
+  --card-shadow-hover: 0 20px 60px rgba(0, 0, 0, 0.35);
+
+  /* Text */
+  --text-light: #ffffff;
+  --text-light-muted: rgba(255, 255, 255, 0.75);
+  --text-dark: #1a1a2e;
+
+  /* Accent */
+  --primary: #60a5fa;
+  --primary-glow: rgba(96, 165, 250, 0.3);
+  --secondary: #fbbf24;
+  --accent-warm: #fb923c;
+  --accent-cool: #34d399;
+
+  /* Transitions */
+  --transition-fast: 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-smooth: 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-bounce: 0.5s cubic-bezier(0.34, 1.56, 0.64, 1);
+
+  /* Spacing */
+  --gap-xs: 8px;
+  --gap-sm: 12px;
+  --gap-md: 20px;
+  --gap-lg: 28px;
+  --gap-xl: 40px;
+
+  /* Font */
+  --font-primary: 'Outfit', 'Space Grotesk', system-ui, sans-serif;
+}
+
+/* =============================================
+   Glass Card Base
+   ============================================= */
+.glass-card {
+  background: var(--card-bg) !important;
+  backdrop-filter: blur(16px) saturate(180%);
+  -webkit-backdrop-filter: blur(16px) saturate(180%);
+  border-radius: var(--card-radius) !important;
+  border: 1px solid var(--card-bg-border) !important;
+  box-shadow: var(--card-shadow);
+  overflow: visible !important;
+  transition: transform var(--transition-smooth),
+              box-shadow var(--transition-smooth),
+              background var(--transition-smooth);
+}
+
+.glass-card:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--card-shadow-hover);
+  background: var(--card-hover-bg) !important;
+}
+
+.glass-card,
+.glass-card * {
+  color: var(--text-light) !important;
+}
+
+/* Force transparent backgrounds */
+.MuiCard-root,
+.city-card {
+  background-color: transparent !important;
+}
+
+.glass-card {
+  background: var(--card-bg) !important;
+  backdrop-filter: blur(16px) saturate(180%) !important;
+  border: 1px solid var(--card-bg-border) !important;
+}

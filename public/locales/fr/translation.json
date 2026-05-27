@@ -1,0 +1,10 @@
+{
+  "Clear Sky": "Ciel Dégagé",
+  "Clear Night": "Nuit Claire",
+  "Partly Cloudy": "Partiellement Nuageux",
+  "Overcast": "Couvert",
+  "Fog": "Brouillard",
+  "Thunderstorm": "Orage",
+  "weather.unknown": "Inconnu",
+  "labels": { "sunny": "Ensoleillé", "cloudy": "Nuageux", "rain": "Pluie" }
+}
